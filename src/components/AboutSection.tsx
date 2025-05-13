@@ -24,9 +24,12 @@ const AboutSection: FC = () => {
           </p>
         </div>
         <Image
+          width={500}
+          height={300}
           src="/birthday-bg.jpg"
           alt="Doğum Günü Partisi"
           className="rounded-lg"
+          priority 
         />
       </div>
     </section>
