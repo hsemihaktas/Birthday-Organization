@@ -1,10 +1,11 @@
+import Image from "next/image";
 import { FC } from "react";
 
 const VisionAndMissionSection: FC = () => {
   return (
     <section className="bg-gray-100 py-10 px-4">
       <div className="max-w-5xl mx-auto grid md:grid-cols-2 gap-6 items-center text-center">
-        <img
+        <Image
           src="/vision&mission-bg.jpg"
           alt="Doğum Günü Partisi"
           className="rounded-lg w-full mx-auto md:mx-0"

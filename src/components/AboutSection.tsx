@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { FC } from "react";
 
 const AboutSection: FC = () => {
@@ -22,7 +23,7 @@ const AboutSection: FC = () => {
             değil, yıllar boyunca unutulmayacak anılar yaratmayı hedefliyoruz.
           </p>
         </div>
-        <img
+        <Image
           src="/birthday-bg.jpg"
           alt="Doğum Günü Partisi"
           className="rounded-lg"

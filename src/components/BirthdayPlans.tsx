@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { FC } from "react";
 
 const plans = [
@@ -26,7 +27,7 @@ const BirthdayPlans: FC = () => {
     <section className="py-16 bg-gray-50">
       <div className="max-w-6xl mx-auto px-4 grid md:grid-cols-12 gap-5 items-center">
   <div className="md:col-span-5 flex justify-center">
-    <img
+    <Image
       src="/cake.jpg"
       alt="Doğum günü pastası"
       className="rounded-xl shadow-lg w-full max-w-md md:max-w-lg"
