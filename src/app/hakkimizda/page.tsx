@@ -1,6 +1,6 @@
-import AboutSection from "@/components/AboutSection";
-import WhyUs from "@/components/WhyUs";
-import TeamSection from "@/components/TeamSection";
+import AboutSection from "../../components/AboutSection";
+import WhyUs from "../../components/WhyUs";
+import TeamSection from "../../components/TeamSection";
 import React from "react";
 import VisionAndMissionSection from "@/components/Vision&MissionSection";
 
