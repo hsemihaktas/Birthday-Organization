@@ -1,10 +1,5 @@
 import React from 'react';
 
-interface ExtraFeature {
-  name: string;
-  included: boolean;
-}
-
 interface PackageCardProps {
   name: string;
   tag: string;
