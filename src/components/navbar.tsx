@@ -35,30 +35,22 @@ const Navbar: FC = () => {
           >
             Paketlerimiz
           </Link>
-          <a
-            href="/galeri"
-             className={`font-medium transition ${
-              pathname === "/galeri" ? "text-rose-500" : "text-gray-800 hover:text-rose-500"
-            }`}
-          >
-            Galeri
-          </a>
-          <a
+          <Link
             href="/hakkimizda"
              className={`font-medium transition ${
               pathname === "/hakkimizda" ? "text-rose-500" : "text-gray-800 hover:text-rose-500"
             }`}
           >
             Hakkımızda
-          </a>
-          <a
+          </Link>
+          <Link
             href="/iletisim"
              className={`font-medium transition ${
               pathname === "/iletisim" ? "text-rose-500" : "text-gray-800 hover:text-rose-500"
             }`}
           >
             İletişim
-          </a>
+          </Link>
         </nav>
 
         {/* CTA Butonu */}
