@@ -7,29 +7,40 @@ const plans = [
     name: "Standart",
     price: "5,000 ₺",
     features: [
-      "Retünvet",
-      "Almö hed",
-      "5 urfonäm",
-      "Ekstra süsleme",
-      "DJ hizmeti",
+      "Masa ve sandalye süslemesi",
+      "Balon dekorasyonu",
+      "Doğum günü pastası (1 kaylı)",
+      "Müzik yayını (USB/CD)",
+      "Online Davetiye",
     ],
     buttonLabel: "Rezervasyon Yap",
   },
   {
     name: "Premium",
-    price: "10,000 ₺",
-    features: ["Retäimet", "Almö hed", "5 urforäm"],
+    price: "9,000 ₺",
+    features: [
+      "Tema süslemeleri",
+      "Balon kemeri & giriş takı",
+      "Doğum günü pastası (2 katlı)",
+      "DJ performansı",
+      "Online Davetiye",
+      "Fotoğraf çekimi",
+      "Palyaço"
+    ],
     buttonLabel: "Rezervasyon Yap",
   },
   {
     name: "Lüks",
-    price: "20,000 ₺",
+    price: "15,000 ₺",
     features: [
-      "Retünvet",
-      "Almö hed",
-      "3 urfonäm",
-      "VIP karşılama",
-      "Fotoğraf albümü",
+      "Kişiye özel tema süslemeleri",
+      "Balon dekoru ve arka plan tasarımı",
+      "Özel tasarım doğum günü pastası",
+      "Profesyonel DJ",
+      "Baskılı davetiye (adetli)",
+      "Fotoğraf çekimi",
+      "Palyaço",
+      "Animasyon Ekibi"
     ],
     buttonLabel: "Rezervasyon Yap",
   },
@@ -65,17 +76,17 @@ const BirthdayPlans: FC = () => {
               >
                 <div>
                   <h3 className="text-xl font-semibold mb-2">{plan.name}</h3>
-                  <p className="text-2xl font-bold mb-4">{plan.price}</p>
+                  <p className="text-2xl font-bold mb-4 text-rose-700">{plan.price}</p>
                   <ul className="text-sm text-gray-600 space-y-1 mb-6 min-h-[100px]">
                     {plan.features.map((feature, i) => (
-                      <li key={i}>✓ {feature}</li>
+                      <li key={i}>✔ {feature}</li>
                     ))}
                   </ul>
                 </div>
                 <Link
-                href="/rezervasyon"
-                className="mt-auto w-full bg-rose-500 text-white py-2 rounded hover:bg-rose-700 hover:scale-[1.02] transition-transform text-center"
->
+                  href="/rezervasyon"
+                  className="mt-auto w-full bg-rose-500 text-white py-2 rounded hover:bg-rose-700 hover:scale-[1.02] transition-transform text-center"
+                >
                   {plan.buttonLabel}
                 </Link>
               </div>

@@ -14,11 +14,6 @@ const packages = [
       'Müzik yayını (USB/CD)',
       'Online Davetiye',
     ],
-    extras: [
-      { name: 'Fotoğraf çekimi', included: false },
-      { name: 'Palyaço', included: false },
-      { name: 'Animasyon Ekibi', included: false },
-    ],
   },
   {
     name: 'Premium Parti',
@@ -31,11 +26,8 @@ const packages = [
       'Doğum günü pastası (2 katlı)',
       'DJ Performansı',
       'Online Davetiye',
-    ],
-    extras: [
-      { name: 'Fotoğraf çekimi', included: true },
-      { name: 'Palyaço', included: true },
-      { name: 'Animasyon Ekibi', included: false },
+      'Fotoğraf çekimi',
+      'Palyaço',
     ],
   },
   {
@@ -49,11 +41,9 @@ const packages = [
       'Özel tasarım doğum günü pastası',
       'Profesyonel DJ',
       'Baskılı davetiye (adetli)',
-    ],
-    extras: [
-      { name: 'Fotoğraf çekimi', included: true },
-      { name: 'Palyaço', included: true },
-      { name: 'Animasyon Ekibi', included: true },
+      'Fotoğraf çekimi',
+      'Palyaço',
+      'Animasyon Ekibi',
     ],
   },
 ];
