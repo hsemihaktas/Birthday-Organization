@@ -4,18 +4,18 @@ import { FaUserTie, FaGift, FaRegSmile } from "react-icons/fa";
 const features = [
   {
     icon: <FaUserTie size={36} />,
-    title: "Profesyonel Hizmet",
-    description: "Lorem ipsum dolor sit amet, consectetur adipiscing.",
+    title: "🎉 Profesyonel Hizmet",
+    description: "Etkinliğinizin her detayını sizin yerinize biz düşünüyoruz. Deneyimli ekibimizle kusursuz bir doğum günü organizasyonu sunuyoruz.",
   },
   {
     icon: <FaGift size={36} />,
-    title: "Kişiye Özel Kınlama",
-    description: "Lorem ipsum dolor sit amet, consectetur adipiscing.",
+    title: "🎈 Kişiye Özel Kınlama",
+    description: "Her kutlama size özel olmalı! İsteklerinize uygun konseptler ve detaylarla unutulmaz bir doğum günü yaratıyoruz.",
   },
   {
     icon: <FaRegSmile size={36} />,
-    title: "Unutulmaz Anlar",
-    description: "Lorîsum doloristam quin aqian comanlăs aripscring.",
+    title: "📸 Unutulmaz Anlar",
+    description: "Sadece bir gün değil, ömür boyu hatırlanacak anılar… Eğlence dolu anları sevdiklerinizle paylaşmanız için yanınızdayız.",
   },
 ];
 

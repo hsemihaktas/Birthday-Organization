@@ -5,7 +5,7 @@ const packages = [
   {
     name: 'Standart Parti',
     tag: 'Ekonomik',
-    price: '5.000 ₺',
+    price: '15.000 ₺',
     people: '20 kişiye kadar',
     features: [
       'Masa ve sandalye süslemesi',
@@ -18,7 +18,7 @@ const packages = [
   {
     name: 'Premium Parti',
     tag: 'Tavsiye Edilen',
-    price: '9.000 ₺',
+    price: '30.000 ₺',
     people: '40 kişiye kadar',
     features: [
       'Tema süslemeleri',
@@ -33,7 +33,7 @@ const packages = [
   {
     name: 'Lüks Parti',
     tag: 'Premium',
-    price: '15.000 ₺',
+    price: '45.000 ₺',
     people: '75 kişiye kadar',
     features: [
       'Kişiye özel tema tasarımı',

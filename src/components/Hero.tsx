@@ -11,11 +11,10 @@ export default function Hero() {
       {/* İçerik */}
       <div className="relative z-10 max-w-2xl mx-auto">
         <h1 className="text-4xl md:text-5xl font-bold mb-4">
-          Doğum Günü Partisi
+          Kutlamaya Hazır mısınız?
         </h1>
         <p className="text-lg mb-6">
-          Herelama hir hiqet dos eirganizavson ve urvitēnatārte
-          orgāniżasyonunuz. Sarta kārane f’leriitirde heteminigis
+          Size özel, unutulmaz doğum günü partileri için hemen yerinizi ayırtın!
         </p>
         <div>
           <Link

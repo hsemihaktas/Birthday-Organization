@@ -8,10 +8,6 @@ const faqData = [
       'En az 1 ay önceden rezervasyon yapmanızı öneririz. Özellikle yaz ayları, mevsim geçişleri ve hafta sonları çok yoğun olduğu için daha da erken rezervasyon yapılması gerekmektedir.',
   },
   {
-    question: 'Paketlere ekstra hizmet ekleyebilir miyim?',
-    answer: 'Evet, dilediğiniz ekstra hizmeti paketinize ekleyebilirsiniz.',
-  },
-  {
     question: 'İptal politikanız nedir?',
     answer:
       'Organizasyondan en az 1 hafta önce iptal bildirimi yapmanız durumunda ücretin %80’i iade edilir.',
