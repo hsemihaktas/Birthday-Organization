@@ -54,12 +54,12 @@ const Navbar: FC = () => {
         </nav>
 
         {/* CTA Butonu */}
-        <a
-          href="#rezervasyon"
+        <Link
+          href="/rezervasyon"
           className="ml-4 bg-rose-500 hover:bg-rose-600 text-white px-4 py-2 rounded-md text-sm font-semibold transition"
         >
           Rezervasyon Yap
-        </a>
+        </Link>
       </div>
     </header>
   );

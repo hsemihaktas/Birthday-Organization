@@ -1,5 +1,6 @@
-import Image from "next/image";
 import { FC } from "react";
+import Image from "next/image";
+import Link from "next/link";
 
 const plans = [
   {
@@ -71,9 +72,12 @@ const BirthdayPlans: FC = () => {
                     ))}
                   </ul>
                 </div>
-                <button className="mt-auto w-full bg-rose-500 text-white py-2 rounded hover:bg-rose-700 hover:scale-[1.02] transition-transform">
+                <Link
+                href="/rezervasyon"
+                className="mt-auto w-full bg-rose-500 text-white py-2 rounded hover:bg-rose-700 hover:scale-[1.02] transition-transform text-center"
+>
                   {plan.buttonLabel}
-                </button>
+                </Link>
               </div>
             ))}
           </div>
