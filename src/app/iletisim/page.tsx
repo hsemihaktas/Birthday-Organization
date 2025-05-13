@@ -7,6 +7,7 @@ import { useRouter } from "next/navigation";
 interface FormData {
   fullName: string;
   email: string;
+  phoneNumber: string;
   title: string;
   message: string;
 }
@@ -14,6 +15,7 @@ interface FormData {
 const RezervasyonPage = () => {
   const [formData, setFormData] = useState<FormData>({
     fullName: "",
+    phoneNumber: "",
     email: "",
     title: "",
     message: "",
@@ -38,6 +40,7 @@ const RezervasyonPage = () => {
     // Form verilerini Email.js'e gönder
     const templateParams = {
       full_name: formData.fullName,
+      phone: formData.phoneNumber,
       email: formData.email,
       title: formData.title,
       message: formData.message,
@@ -68,61 +71,79 @@ const RezervasyonPage = () => {
   return (
     <>
       <div className="max-w-4xl mx-auto p-6 bg-white shadow-lg rounded-lg mt-10 ">
-        <h1 className="text-2xl font-semibold text-center mb-6">
-          Bize Ulaşın
-        </h1>
+        <h1 className="text-2xl font-semibold text-center mb-6">Bize Ulaşın</h1>
         <form onSubmit={handleSubmit}>
-          <div className="mb-4">
-            <label
-              htmlFor="fullName"
-              className="block text-sm font-medium text-gray-700"
-            >
-              Ad Soyad:
-            </label>
-            <input
-              type="text"
-              id="fullName"
-              name="fullName"
-              value={formData.fullName}
-              onChange={handleChange}
-              required
-              className="mt-1 block w-full p-2 border border-gray-300 rounded-md shadow-sm focus:ring-indigo-500 focus:border-indigo-500"
-            />
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:gap-6 mb-4">
+            <div className="mb-4">
+              <label
+                htmlFor="fullName"
+                className="block text-sm font-medium text-gray-700"
+              >
+                Adınız Soyadınız:
+              </label>
+              <input
+                type="text"
+                id="fullName"
+                name="fullName"
+                value={formData.fullName}
+                onChange={handleChange}
+                required
+                className="mt-1 block w-full p-2 border border-gray-300 rounded-md shadow-sm focus:ring-indigo-500 focus:border-indigo-500"
+              />
+            </div>
+            <div>
+              <label
+                htmlFor="email"
+                className="block text-sm font-medium text-gray-700"
+              >
+                E-posta:
+              </label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                value={formData.email}
+                onChange={handleChange}
+                required
+                className="mt-1 block w-full p-2 border border-gray-300 rounded-md shadow-sm focus:ring-indigo-500 focus:border-indigo-500"
+              />
+            </div>
           </div>
-
-          <div className="mb-4">
-            <label
-              htmlFor="email"
-              className="block text-sm font-medium text-gray-700"
-            >
-              E-posta:
-            </label>
-            <input
-              type="email"
-              id="email"
-              name="email"
-              value={formData.email}
-              onChange={handleChange}
-              required
-              className="mt-1 block w-full p-2 border border-gray-300 rounded-md shadow-sm focus:ring-indigo-500 focus:border-indigo-500"
-            />
-          </div>
-          <div className="mb-4">
-            <label
-              htmlFor="title"
-              className="block text-sm font-medium text-gray-700"
-            >
-              Konu:
-            </label>
-            <input
-              type="text"
-              id="title"
-              name="title"
-              value={formData.title}
-              onChange={handleChange}
-              required
-              className="mt-1 block w-full p-2 border border-gray-300 rounded-md shadow-sm focus:ring-indigo-500 focus:border-indigo-500"
-            />
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:gap-6 mb-4">
+            <div className="mb-4">
+              <label
+                htmlFor="phoneNumber"
+                className="block text-sm font-medium text-gray-700"
+              >
+                Telefon Numaranız:
+              </label>
+              <input
+                type="text"
+                id="phoneNumber"
+                name="phoneNumber"
+                value={formData.phoneNumber}
+                onChange={handleChange}
+                required
+                className="mt-1 block w-full p-2 border border-gray-300 rounded-md shadow-sm focus:ring-indigo-500 focus:border-indigo-500"
+              />
+            </div>
+            <div >
+              <label
+                htmlFor="title"
+                className="block text-sm font-medium text-gray-700"
+              >
+                Konu:
+              </label>
+              <input
+                type="text"
+                id="title"
+                name="title"
+                value={formData.title}
+                onChange={handleChange}
+                required
+                className="mt-1 block w-full p-2 border border-gray-300 rounded-md shadow-sm focus:ring-indigo-500 focus:border-indigo-500"
+              />
+            </div>
           </div>
           <div className="mb-4">
             <label
