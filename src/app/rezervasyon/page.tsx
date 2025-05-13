@@ -60,7 +60,7 @@ const RezervasyonPage = () => {
         templateParams,
         "ce_pZYQ0R1AWNs_7n" // Email.js kullanıcı ID'nizi buraya girin
       )
-      .then((response) => {
+      .then(() => {
         setShowModal(true);
       })
       .catch((error) => {
